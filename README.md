@@ -36,6 +36,7 @@
 * [Mill](https://github.com/com-lihaoyi/mill) - Build tool striving for simplicity, inspired by [Bazel](https://www.bazel.build/).
 * [Bloop](https://github.com/scalacenter/bloop) - Scala build server and command-line tool for fast developer workflows.
 * [Seed](https://github.com/tindzk/seed) - Build tool based on Bloop. Focuses on user experience and cross-platform builds, inspired by [Cargo](https://github.com/rust-lang/cargo).
+* [Deder](https://github.com/sake92/deder) - Config-based, concurrent client-server build tool for Scala JVM, Scala.js and Scala Native.
 
 ## Functional Programming
 * [Shapeless](https://github.com/milessabin/shapeless) - Library for generic programming.
